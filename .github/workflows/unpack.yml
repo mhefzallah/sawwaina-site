@@ -1,0 +1,24 @@
+name: Unpack static site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the built site into the repo root
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          unzip -q *.zip -d "$tmp"
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$tmp"/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add built site files"
+          git push origin HEAD:main
