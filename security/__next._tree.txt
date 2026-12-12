@@ -1,0 +1,7 @@
+:HL["/sawwaina-site/_next/static/chunks/0weq1jas1-f7d.css","style"]
+:HL["/sawwaina-site/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sawwaina-site/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"security","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(marketing)","h":96,"c":"$Q2"}]]
+0:{"b":"T6llD3POzYlgR72SKVjYX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
